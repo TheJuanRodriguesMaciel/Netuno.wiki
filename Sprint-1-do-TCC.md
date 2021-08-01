@@ -1,7 +1,6 @@
 Link da documentação swagger das Apis e seus respectivos Endpoints: https://app.swaggerhub.com/apis/juan.dev.build/Netuno/1
 
 Links dos mocks utilizados na documentação Swagger:
-
     1. Endpoint de Produtos - https://60fb1dce91156a0017b4c794.mockapi.io/netuno/api/products
     2. Endpoint de Vendas - https://60fb1dce91156a0017b4c794.mockapi.io/netuno/api/sales
     3. Endpoint de Fornecedores - https://60fb1dce91156a0017b4c794.mockapi.io/netuno/api/Providers
