@@ -21,7 +21,7 @@
 
 **As stacks utilizadas no sistemas:**
     **1) Frontend:** Vuejs
-    **2) Backend:** ExpressJS - NodeJs
-    **3) Banco de dados:** WorkBench - Mysql
+    **2) Backend:** NodeJs - ExpressJS 
+    **3) Banco de dados:** Mysql - WorkBench 
 
 
