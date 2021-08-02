@@ -19,7 +19,7 @@
 
 **Documento casos de uso:** https://fastcodebr-my.sharepoint.com/:w:/g/personal/juan_fasters_com_br/EWYYZnfJbl9Nnb_6_mffBLYBIUXHl_Xhu_1R4Cbur4qd4Q?e=0q2jKN
 
-**As stacks utilizadas no sistemas serão:**
+**As stacks utilizadas no sistemas:**
     **1) Frontend:** Vuejs
     **2) Backend:** ExpressJS - NodeJs
     **3) Banco de dados:** WorkBench - Mysql
